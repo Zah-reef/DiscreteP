@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!--
+  TEMPORARY PLACEHOLDER PAGE.
+  Replace this file with the real "Discrete Pleasures" design once it's available.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discrete Pleasures</title>
+  <meta name="description" content="Discrete Pleasures — launching soon." />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="Discrete Pleasures" />
+  <meta property="og:description" content="Launching soon." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0d0d0f;
+      --fg: #f4f1ea;
+      --muted: #8c8780;
+      --accent: #c9a96a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background:
+        radial-gradient(1200px 600px at 50% -10%, #1c1b1f 0%, var(--bg) 60%) fixed,
+        var(--bg);
+      color: var(--fg);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100%;
+      padding: 2rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      text-align: center;
+      max-width: 40rem;
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      letter-spacing: 0.02em;
+      line-height: 1.05;
+    }
+    .divider {
+      width: 3rem;
+      height: 1px;
+      background: var(--accent);
+      margin: 2rem auto;
+      opacity: 0.7;
+    }
+    p.tagline {
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      letter-spacing: 0.02em;
+    }
+    a.contact {
+      display: inline-block;
+      margin-top: 2.5rem;
+      color: var(--fg);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border: 1px solid rgba(201, 169, 106, 0.5);
+      padding: 0.85rem 1.75rem;
+      border-radius: 999px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    a.contact:hover {
+      background: rgba(201, 169, 106, 0.12);
+      border-color: var(--accent);
+    }
+    footer {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Discrete Pleasures</div>
+    <h1>Something refined<br />is on its way.</h1>
+    <div class="divider"></div>
+    <p class="tagline">Our store is being prepared with care. Check back soon.</p>
+    <a class="contact" href="mailto:hello@discretepleasures.store">Get in touch</a>
+  </main>
+  <footer>&copy; <span id="year"></span> Discrete Pleasures</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
