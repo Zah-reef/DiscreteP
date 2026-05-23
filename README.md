@@ -1,29 +1,31 @@
 # Discrete Pleasures
 
-Website for **discretepleasures.store**, deployed on Vercel.
+Intimate wellness, elevated — a single-page storefront experience.
 
-## Status
-
-`index.html` is a **temporary placeholder** (a "launching soon" page). It should be
-replaced with the real *Discrete Pleasures* design once that file is available.
+A scroll-driven luxury storefront: a cinematic unboxing that scrubs as you
+scroll, three switchable color themes (Onyx / Champagne / Terracotta), a
+craftsmanship triptych, product detail pages, and a discreet checkout drawer.
 
 ## Stack
 
-Static site — plain HTML/CSS, no build step. Vercel serves `index.html` directly.
+Static site — no build step. React 18 + Babel run in the browser via CDN,
+so the site can be served directly from any static host.
 
-## Deploying
+- `index.html` — entry point, theme tokens, fonts
+- `src/*.jsx` — React components (loaded as `text/babel`)
+- `assets/` — photography and the unboxing video
 
-This repo is intended to be connected to the Vercel project that owns the
-`discretepleasures.store` domain. Once connected:
+## Run locally
 
-- Pushes to the production branch (`main`) deploy to production.
-- Pull requests get preview deployments.
+Serve the folder with any static server, e.g.:
 
-`vercel.json` enables clean URLs and disables trailing slashes.
+```
+npx serve .
+```
 
-## Custom domain / DNS
+Then open the printed URL.
 
-`discretepleasures.store` points at Vercel via:
+## Deploy
 
-- **A** record on `@` → `76.76.21.21`
-- **CNAME** record on `www` → `cname.vercel-dns.com`
+Hosted on Vercel as a static site (see `vercel.json`). Pushes to `main`
+deploy automatically.

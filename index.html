@@ -1,109 +1,116 @@
-<!DOCTYPE html>
-<!--
-  TEMPORARY PLACEHOLDER PAGE.
-  Replace this file with the real "Discrete Pleasures" design once it's available.
--->
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Discrete Pleasures</title>
-  <meta name="description" content="Discrete Pleasures — launching soon." />
-  <meta name="robots" content="noindex" />
-  <meta property="og:title" content="Discrete Pleasures" />
-  <meta property="og:description" content="Launching soon." />
-  <meta property="og:type" content="website" />
-  <style>
-    :root {
-      --bg: #0d0d0f;
-      --fg: #f4f1ea;
-      --muted: #8c8780;
-      --accent: #c9a96a;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; }
-    body {
-      background:
-        radial-gradient(1200px 600px at 50% -10%, #1c1b1f 0%, var(--bg) 60%) fixed,
-        var(--bg);
-      color: var(--fg);
-      font-family: "Helvetica Neue", Arial, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100%;
-      padding: 2rem;
-      -webkit-font-smoothing: antialiased;
-    }
-    main {
-      text-align: center;
-      max-width: 40rem;
-    }
-    .eyebrow {
-      font-size: 0.75rem;
-      letter-spacing: 0.4em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-    }
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 400;
-      font-size: clamp(2.5rem, 8vw, 5rem);
-      letter-spacing: 0.02em;
-      line-height: 1.05;
-    }
-    .divider {
-      width: 3rem;
-      height: 1px;
-      background: var(--accent);
-      margin: 2rem auto;
-      opacity: 0.7;
-    }
-    p.tagline {
-      color: var(--muted);
-      font-size: 1.05rem;
-      line-height: 1.7;
-      letter-spacing: 0.02em;
-    }
-    a.contact {
-      display: inline-block;
-      margin-top: 2.5rem;
-      color: var(--fg);
-      text-decoration: none;
-      font-size: 0.85rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      border: 1px solid rgba(201, 169, 106, 0.5);
-      padding: 0.85rem 1.75rem;
-      border-radius: 999px;
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-    a.contact:hover {
-      background: rgba(201, 169, 106, 0.12);
-      border-color: var(--accent);
-    }
-    footer {
-      position: fixed;
-      bottom: 1.5rem;
-      left: 0;
-      right: 0;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discrete Pleasures — Intimate Wellness, Elevated.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Onyx (default) */
+    --bg: #0a0807;
+    --bg-soft: #141110;
+    --bg-elev: #1c1816;
+    --ink: #f4ede1;
+    --ink-soft: #c8bba6;
+    --ink-mute: #7a6f5d;
+    --gold: #c9a76a;
+    --gold-soft: #b08e54;
+    --gold-deep: #5e4a2a;
+    --accent: #c9a76a;
+    --accent-soft: #b08e54;
+    --hairline: rgba(201,167,106,0.18);
+    --hairline-strong: rgba(201,167,106,0.35);
+    --shadow: 0 30px 80px -20px rgba(0,0,0,0.7);
+    --product-tone: #1a1614;
+  }
+  html[data-theme="terracotta"] {
+    --bg: #2a1410;
+    --bg-soft: #371a13;
+    --bg-elev: #4a2218;
+    --ink: #f6e9d8;
+    --ink-soft: #e0c4a3;
+    --ink-mute: #a8836a;
+    --gold: #e8c48a;
+    --gold-soft: #d4a866;
+    --accent: #c45a3a;
+    --accent-soft: #a8472b;
+    --hairline: rgba(232,196,138,0.18);
+    --hairline-strong: rgba(232,196,138,0.4);
+    --product-tone: #c45a3a;
+  }
+  html[data-theme="champagne"] {
+    --bg: #1a1410;
+    --bg-soft: #251d16;
+    --bg-elev: #322619;
+    --ink: #f8efe0;
+    --ink-soft: #e2d2b6;
+    --ink-mute: #a89878;
+    --gold: #e8c48a;
+    --gold-soft: #d4a866;
+    --accent: #d6b88a;
+    --accent-soft: #b8986a;
+    --hairline: rgba(232,196,138,0.18);
+    --hairline-strong: rgba(232,196,138,0.4);
+    --product-tone: #d6b88a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    transition: background 900ms cubic-bezier(.65,.05,.36,1), color 900ms cubic-bezier(.65,.05,.36,1);
+    overflow-x: clip;
+  }
+  body { min-height: 100vh; }
+  .serif { font-family: 'Cormorant Garamond', serif; font-weight: 300; letter-spacing: 0.005em; }
+  .micro { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; }
+  .mini { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; }
+  button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+  a { color: inherit; text-decoration: none; }
+  input, textarea { font-family: inherit; }
+  ::selection { background: var(--gold); color: var(--bg); }
+
+  /* Theme transition overlay (gold flash on swap) */
+  .theme-flash {
+    position: fixed; inset: 0; pointer-events: none; z-index: 200;
+    background: var(--accent);
+    opacity: 0;
+    mix-blend-mode: overlay;
+  }
+  .theme-flash.active { animation: flash 900ms cubic-bezier(.65,.05,.36,1); }
+  @keyframes flash {
+    0% { opacity: 0; }
+    30% { opacity: 0.35; }
+    100% { opacity: 0; }
+  }
+
+  /* Page lock during box-open scroll */
+  body.boxed { overflow: hidden; }
+</style>
 </head>
 <body>
-  <main>
-    <div class="eyebrow">Discrete Pleasures</div>
-    <h1>Something refined<br />is on its way.</h1>
-    <div class="divider"></div>
-    <p class="tagline">Our store is being prepared with care. Check back soon.</p>
-    <a class="contact" href="mailto:hello@discretepleasures.store">Get in touch</a>
-  </main>
-  <footer>&copy; <span id="year"></span> Discrete Pleasures</footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<div id="root"></div>
+<div class="theme-flash" id="themeFlash"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="src/products.jsx"></script>
+<script type="text/babel" src="src/svg.jsx"></script>
+<script type="text/babel" src="src/nav.jsx"></script>
+<script type="text/babel" src="src/landing.jsx"></script>
+<script type="text/babel" src="src/box.jsx"></script>
+<script type="text/babel" src="src/collection.jsx"></script>
+<script type="text/babel" src="src/product.jsx"></script>
+<script type="text/babel" src="src/checkout.jsx"></script>
+<script type="text/babel" src="src/footer.jsx"></script>
+<script type="text/babel" src="src/app.jsx"></script>
 </body>
 </html>
